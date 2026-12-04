@@ -1,0 +1,11 @@
+﻿[2026-12-04 13:46:41] Công cụ sẵn sàng. Chọn Kiểm tra Git hoặc CẬP NHẬT / PUSH.
+[2026-12-04 13:46:44] > C:\Program Files\Git\cmd\git.exe --version
+[2026-12-04 13:46:44] git version 2.55.0.windows.3
+[2026-12-04 13:46:44] > C:\Program Files\Git\cmd\git.exe -C C:\Users\catxa\Downloads\DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED\v17src status --short
+[2026-12-04 13:46:44] fatal: not a git repository (or any of the parent directories): .git
+[2026-12-04 13:46:44] LỖI: C:\Program Files\Git\cmd\git.exe thất bại (mã 128). Xem nhật ký ở cuối cửa sổ.
+[2026-12-04 13:46:50] > C:\Program Files\Git\cmd\git.exe -C C:\Users\catxa\Downloads\DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED\v17src init
+[2026-12-04 13:46:50] Initialized empty Git repository in C:/Users/catxa/Downloads/DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED/v17src/.git/
+[2026-12-04 13:46:50] > C:\Program Files\Git\cmd\git.exe -C C:\Users\catxa\Downloads\DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED\v17src branch -M main
+[2026-12-04 13:46:50] > C:\Program Files\Git\cmd\git.exe -C C:\Users\catxa\Downloads\DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED\v17src remote add origin https://github.com/anhnv028cdt516/DT-JobExchange.git
+[2026-12-04 13:46:51] > C:\Program Files\Git\cmd\git.exe -C C:\Users\catxa\Downloads\DT-JobExchange_v1.9.2_GitHub_Uploader_FIXED\v17src add -A
